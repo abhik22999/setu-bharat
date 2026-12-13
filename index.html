@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SETU Bharat · Concept prototype</title>
+<meta name="claude:search" content="A clickable app prototype for a household life-insurance protection check. You pick a role (customer, rural family, nominee, advisor, leadership or judge), a language and a theme, then walk through a Suraksha Score, plan choice and explain-back consent. Navy and gold app styling with a sidebar on desktop and a bottom bar on phones. Also called a fintech onboarding demo or insurtech mock-up.">
+<meta name="description" content="SETU Bharat: a concept prototype showing a household Suraksha Score, explain-back consent and an advisor copilot. Team Nexus, HDFC Life Aspire 3.0. Not an HDFC Life product.">
+<meta property="og:title" content="SETU Bharat · Concept prototype">
+<meta property="og:description" content="Every family sees its own Suraksha Score before any product is shown. Concept prototype by Team Nexus for HDFC Life Aspire 3.0.">
+<meta name="theme-color" content="#061a3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23072a57'/%3E%3Cpath d='M10 42c8-16 36-16 44 0' fill='none' stroke='%23f2a900' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M18 42v-8M32 42V28M46 42v-8' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M8 46h48' stroke='%23e3262e' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link id="scriptfont" rel="stylesheet" href="">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="portal" class="portal" hidden></div>
+<div id="shell" class="shell" hidden>
+  <aside class="sidebar" id="sidebar" aria-label="Navigation"></aside>
+  <div class="mainwrap">
+    <header class="appbar" id="appbar"></header>
+    <main id="app"></main>
+    <footer>SETU Bharat · Team Nexus (Abhay Kothavade, Parth Pete, Shreyas Kulkarni), SCMHRD Pune · Concept prototype for HDFC Life Aspire 3.0. Fictional data; indicative numbers; simulated integrations.</footer>
+  </div>
+  <nav class="bottomnav" id="bottomnav" aria-label="Sections"></nav>
+</div>
+<div class="scrim" id="scrim" data-act="close-sheet" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Settings" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
